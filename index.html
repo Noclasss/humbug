@@ -58,109 +58,127 @@ pre { background:#f3f3f3; border-radius:10px; padding:10px; white-space:pre-wrap
 // [brand, name, price GBP, image, product url, shop, category]
 const ITEMS = [
 ["Tu", "Snow & Ski Gloves", 5.6, "https://media.4rgos.it/s/Argos/tuc148037791_R_SET/1?w=540&h=732&fmt=webp", "https://www.tu.co.uk/product/tuc148037791", "Tu at Sainsbury's", "gloves"],
-["Tu", "Black Snow Gloves", 8.0, "https://media.4rgos.it/s/Argos/tuc148209661_R_SET/1?w=540&h=732&fmt=webp", "https://www.tu.co.uk/product/tuc148209661", "Tu at Sainsbury's", "gloves"],
+["Tu", "Cherry Double Pom Beanie & Mittens Set", 6.8, "https://media.4rgos.it/s/Argos/tuc148303147_R_SET/1?w=540&h=732&fmt=webp", "https://www.tu.co.uk/product/tuc148303147", "Tu at Sainsbury's", "gloves"],
 ["John Lewis", "Men's Pure Cashmere Gloves", 35.0, "https://media.johnlewiscontent.com/i/JohnLewis/114658194?wid=500", "https://www.johnlewis.com/john-lewis-mens-pure-cashmere-gloves/p115372682", "John Lewis", "gloves"],
-["Snow Peak", "Polartec Power Stretch Gloves Black", 45.0, "https://cdn.shopify.com/s/files/1/0491/9773/files/Snow-Peak-Polartec-Power-Stretch-Gloves-Black.png?width=500", "https://www.oipolloi.com/products/snow-peak-polartec-power-stretch-gloves-black", "Oi Polloi", "gloves"],
-["French Connection", "Leather Faux Fur Cuff Gloves", 45.0, "https://media.johnlewiscontent.com/i/JohnLewis/016198053?wid=500", "https://www.johnlewis.com/french-connection-leather-faux-fur-cuff-gloves-dark-brown-black/p115951367", "John Lewis", "gloves"],
-["Celtic & Co.", "Pure Cashmere Ribbed Gloves", 69.0, "https://media.johnlewiscontent.com/i/JohnLewis/016046614?wid=500", "https://www.johnlewis.com/celtic-co-pure-cashmere-ribbed-gloves-oxblood/p115941299", "John Lewis", "gloves"],
-["John Lewis", "Cashmere Lined Leather Gloves", 59.0, "https://media.johnlewiscontent.com/i/JohnLewis/013091711?wid=500", "https://www.johnlewis.com/john-lewis-cashmere-lined-leather-gloves/p115356471", "John Lewis", "gloves"],
+["John Lewis", "Cashmere Gloves", 39.0, "https://media.johnlewiscontent.com/i/JohnLewis/114609583?wid=500", "https://www.johnlewis.com/john-lewis-cashmere-gloves/p112374235", "John Lewis", "gloves"],
+["Monsoon", "London Fair Isle Bobble Hat & Gloves Set", 23.2, "https://media.4rgos.it/s/Argos/tuc149240002_R_SET/1?w=540&h=732&fmt=webp", "https://www.tu.co.uk/product/tuc149240002", "Tu at Sainsbury's", "gloves"],
+["Brora", "Cashmere Wristwarmers Gloves", 65.0, "https://media.johnlewiscontent.com/i/JohnLewis/015500197?wid=500", "https://www.johnlewis.com/brora-cashmere-wristwarmers-gloves-nimbus/p115614999", "John Lewis", "gloves"],
 ["totes", "Cashmere Lined Isotoner Premium Leather Gloves", 50.0, "https://media.johnlewiscontent.com/i/JohnLewis/015698327?wid=500", "https://www.johnlewis.com/totes-cashmere-lined-isotoner-premium-leather-gloves-black/p115710500", "John Lewis", "gloves"],
-["Burberry", "Check cashmere blend gloves", 225.0, "https://cdn.shopify.com/s/files/1/0883/3702/3240/files/32458324_100182922_2048.webp?width=500", "https://www.brownsfashion.com/products/burberry-check-cashmere-blend-gloves-olaaw2600186185", "Browns", "gloves"],
+["Celtic & Co.", "Pure Cashmere Ribbed Gloves", 69.0, "https://media.johnlewiscontent.com/i/JohnLewis/016046614?wid=500", "https://www.johnlewis.com/celtic-co-pure-cashmere-ribbed-gloves-oxblood/p115941299", "John Lewis", "gloves"],
+["Burberry", "Check cashmere blend gloves", 225.0, "https://cdn.shopify.com/s/files/1/0883/3702/3240/files/32458324_100182922_2048.webp?width=500", "https://brownsfashion.com/products/burberry-check-cashmere-blend-gloves-olaaw2600186185", "Browns", "gloves"],
 ["Sealskinz", "Upwell Heated Waterproof Gloves", 190.0, "https://media.johnlewiscontent.com/i/JohnLewis/016517647?wid=500", "https://www.johnlewis.com/sealskinz-upwell-heated-waterproof-gloves-black/p116154088", "John Lewis", "gloves"],
-["Moncler", "Logo-patch ribbed gloves", 405.0, "https://cdn.shopify.com/s/files/1/0883/3702/3240/files/23658194_53993681_2048_b1a3e7fc-ae71-42c0-a109-77086199f989.webp?width=500", "https://www.brownsfashion.com/products/moncler-logo-patch-ribbed-gloves-olpaw2400114557", "Browns", "gloves"],
-["Prada", "Triangle-logo suede gloves", 720.0, "https://cdn.shopify.com/s/files/1/0883/3702/3240/files/25636858_55742749_2048_cb1aa5b8-617e-4a33-a50c-b82dca57deac.webp?width=500", "https://www.brownsfashion.com/products/prada-triangle-logo-suede-gloves-olaaw2400123281", "Browns", "gloves"],
-["Prada", "Logo-plaque panelled gloves", 640.0, "https://cdn.shopify.com/s/files/1/0883/3702/3240/files/23961182_72787016_2048_795f5196-9d2d-44e1-bddd-e62a61fb979e.webp?width=500", "https://www.brownsfashion.com/products/prada-logo-plaque-panelled-gloves-omaaw2400113661", "Browns", "gloves"],
-["Tu", "Brown Acorn Double Pom Beanie Hat", 4.8, "https://media.4rgos.it/s/Argos/tuc148303083_R_SET/1?w=540&h=732&fmt=webp", "https://www.tu.co.uk/product/tuc148303083", "Tu at Sainsbury's", "hat"],
-["John Lewis", "Fair Isle Beanie Hat", 39.0, "https://media.johnlewiscontent.com/i/JohnLewis/114982089?wid=500", "https://www.johnlewis.com/john-lewis-fair-isle-beanie-hat-blue-multi/p115342325", "John Lewis", "hat"],
-["Chinti & Parker", "Wool Rich with Cashmere Ribbed Beanie Hat", 45.0, "https://media.johnlewiscontent.com/i/JohnLewis/015920671?wid=500", "https://www.johnlewis.com/chinti-parker-wool-rich-with-cashmere-ribbed-beanie-hat/p115898565", "John Lewis", "hat"],
+["Rodd & Gunn", "Cardrona Sheepskin Gloves", 199.0, "https://media.johnlewiscontent.com/i/JohnLewis/009252768?wid=500", "https://www.johnlewis.com/rodd-gunn-cardrona-sheepskin-gloves/p112705720", "John Lewis", "gloves"],
+["Prada", "Triangle-logo suede gloves", 720.0, "https://cdn.shopify.com/s/files/1/0883/3702/3240/files/25636858_55742749_2048_cb1aa5b8-617e-4a33-a50c-b82dca57deac.webp?width=500", "https://brownsfashion.com/products/prada-triangle-logo-suede-gloves-olaaw2400123281", "Browns", "gloves"],
+["Moncler", "Padded gloves", 610.0, "https://cdn.shopify.com/s/files/1/0883/3702/3240/files/37446509_74054408_2048_c601c4e7-2bfb-4f47-9884-d5bcccc6bed6.webp?width=500", "https://brownsfashion.com/products/moncler-grenoble-padded-gloves-olpss2700176183", "Browns", "gloves"],
+["Moncler", "Logo-patch ribbed gloves", 405.0, "https://cdn.shopify.com/s/files/1/0883/3702/3240/files/23658194_53993681_2048_b1a3e7fc-ae71-42c0-a109-77086199f989.webp?width=500", "https://brownsfashion.com/products/moncler-logo-patch-ribbed-gloves-olpaw2400114557", "Browns", "gloves"],
+["Tu", "Brown Knitted Reindeer Beanie Hat", 4.8, "https://media.4rgos.it/s/Argos/tuc148303622_R_SET/1?w=540&h=732&fmt=webp", "https://www.tu.co.uk/product/tuc148303622", "Tu at Sainsbury's", "hat"],
+["Tu", "Ribbed Pom Pom Beanie Hats 2-Pack", 5.6, "https://media.4rgos.it/s/Argos/tuc148237514_R_SET/1?w=540&h=732&fmt=webp", "https://www.tu.co.uk/product/tuc148237514", "Tu at Sainsbury's", "hat"],
 ["Tommy Hilfiger", "Flag Cotton Cashmere Blend Beanie", 45.0, "https://media.johnlewiscontent.com/i/JohnLewis/015558593?wid=500", "https://www.johnlewis.com/tommy-hilfiger-flag-cotton-cashmere-blend-beanie/p115632077", "John Lewis", "hat"],
-["John Lewis", "Cashmere Beanie Hat & Scarf Gift Set", 99.0, "https://media.johnlewiscontent.com/i/JohnLewis/115228301alt1?wid=500", "https://www.johnlewis.com/john-lewis-cashmere-beanie-hat-scarf-gift-set-charcoal/p115372690", "John Lewis", "hat"],
-["Calvin Klein", "Pure Cashmere Beanie Hat", 70.0, "https://media.johnlewiscontent.com/i/JohnLewis/015418209?wid=500", "https://www.johnlewis.com/calvin-klein-pure-cashmere-beanie-hat/p115524838", "John Lewis", "hat"],
+["Patagonia", "Snowdrifter Beanie Stormy Mauve", 40.0, "https://cdn.shopify.com/s/files/1/0491/9773/files/Patagonia_Snowdrifter_Beanie_Stormy_Mauve_UKVR7AEQ1L9098_auto_Front_1__2800x2800_q90_qc0.webp?width=500", "https://www.oipolloi.com/products/patagonia-snowdrifter-beanie-stormy-mauve", "Oi Polloi", "hat"],
+["John Lewis", "Fair Isle Beanie Hat", 39.0, "https://media.johnlewiscontent.com/i/JohnLewis/114982089?wid=500", "https://www.johnlewis.com/john-lewis-fair-isle-beanie-hat-blue-multi/p115342325", "John Lewis", "hat"],
+["HUSH", "Cashmere Beanie", 55.0, "https://media.johnlewiscontent.com/i/JohnLewis/016264129?wid=500", "https://www.johnlewis.com/hush-cashmere-beanie/p115966987", "John Lewis", "hat"],
 ["Boden", "Pure Cashmere Animal Print Beanie Hat", 75.0, "https://media.johnlewiscontent.com/i/JohnLewis/016335506?wid=500", "https://www.johnlewis.com/boden-pure-cashmere-animal-print-beanie-hat-brown-multi/p116008047", "John Lewis", "hat"],
-["Moncler", "Wool beanie hat with pom pom", 310.0, "https://cdn.shopify.com/s/files/1/0883/3702/3240/files/25900728_99108209_2048_66ba4c9a-cb35-4d74-b03a-d2ca04ecd792.webp?width=500", "https://www.brownsfashion.com/products/moncler-grenoble-wool-beanie-hat-with-pom-pom-olpss2700176176", "Browns", "hat"],
-["Burberry", "Check cashmere blend beanie", 295.0, "https://cdn.shopify.com/s/files/1/0883/3702/3240/files/31571242_61001271_2048.webp?width=500", "https://www.brownsfashion.com/products/burberry-check-cashmere-blend-beanie-olaaw2600186184", "Browns", "hat"],
-["Prada", "Wool and cashmere beanie", 585.0, "https://cdn.shopify.com/s/files/1/0883/3702/3240/files/34943159_66147371_2048_54a6136d-6f68-4b56-8503-8d62734a07cb.webp?width=500", "https://www.brownsfashion.com/products/prada-wool-and-cashmere-beanie-omaaw2600177027", "Browns", "hat"],
-["Prada", "Wool beanie hat", 430.0, "https://cdn.shopify.com/s/files/1/0883/3702/3240/files/37132231_99078699_2048.webp?width=500", "https://www.brownsfashion.com/products/prada-wool-beanie-hat-olaaw2600187117", "Browns", "hat"],
-["Tu", "Disney Toy Story Christmas Knitted Jumper", 12.8, "https://media.4rgos.it/s/Argos/tuc148091851_R_SET/1?w=540&h=732&fmt=webp", "https://www.tu.co.uk/product/tuc148091851", "Tu at Sainsbury's", "jumper"],
-["Brand Threads", "Harry Potter Hogwarts Christmas Cotton Sweatshirt", 31.0, "https://media.johnlewiscontent.com/i/JohnLewis/016517708?wid=500", "https://www.johnlewis.com/brand-thread-harry-potter-hogwarts-christmas-cotton-sweatshirt-navy-multi/p116154320", "John Lewis", "jumper"],
-["Crew Clothing", "Fair Isle Diamond Pattern Jumper", 69.0, "https://media.johnlewiscontent.com/i/JohnLewis/016464872?wid=500", "https://www.johnlewis.com/crew-clothing-fair-isle-diamond-pattern-jumper-navy-blue/p116092247", "John Lewis", "jumper"],
-["Angel & Rocket", "Fairisle Jumper", 55.0, "https://media.johnlewiscontent.com/i/JohnLewis/016441212?wid=500", "https://www.johnlewis.com/angel-rocket-fairisle-jumper/p116073893", "John Lewis", "jumper"],
+["Jigsaw", "Pure Cashmere Rib Beanie Hat", 79.0, "https://media.johnlewiscontent.com/i/JohnLewis/016286629?wid=500", "https://www.johnlewis.com/jigsaw-pure-cashmere-rib-beanie-hat/p115992329", "John Lewis", "hat"],
+["Moncler", "Wool beanie hat with pom pom", 310.0, "https://cdn.shopify.com/s/files/1/0883/3702/3240/files/25900728_99108209_2048_66ba4c9a-cb35-4d74-b03a-d2ca04ecd792.webp?width=500", "https://brownsfashion.com/products/moncler-grenoble-wool-beanie-hat-with-pom-pom-olpss2700176176", "Browns", "hat"],
+["Burberry", "Check cashmere blend beanie", 295.0, "https://cdn.shopify.com/s/files/1/0883/3702/3240/files/31571242_61001271_2048.webp?width=500", "https://brownsfashion.com/products/burberry-check-cashmere-blend-beanie-olaaw2600186184", "Browns", "hat"],
+["Moncler", "Wool earmuffs", 380.0, "https://cdn.shopify.com/s/files/1/0883/3702/3240/files/38142622_98699114_2048_76eba8ca-a93f-4093-a704-9ec4d3d6f87d.webp?width=500", "https://brownsfashion.com/products/moncler-wool-earmuffs-olpaw2600180006", "Browns", "hat"],
+["Prada", "Wool and cashmere beanie", 585.0, "https://cdn.shopify.com/s/files/1/0883/3702/3240/files/34943159_66147371_2048_54a6136d-6f68-4b56-8503-8d62734a07cb.webp?width=500", "https://brownsfashion.com/products/prada-wool-and-cashmere-beanie-omaaw2600177027", "Browns", "hat"],
+["Prada", "Wool beanie hat", 430.0, "https://cdn.shopify.com/s/files/1/0883/3702/3240/files/37132231_99078699_2048.webp?width=500", "https://brownsfashion.com/products/prada-wool-beanie-hat-olaaw2600187117", "Browns", "hat"],
+["Tu", "Christmas All-Over Print Sweatshirt", 4.0, "https://media.4rgos.it/s/Argos/tuc148241855_R_SET/1?w=540&h=732&fmt=webp", "https://www.tu.co.uk/product/tuc148241855", "Tu at Sainsbury's", "jumper"],
+["Tu", "Family Matching Women's Fairisle Heart & Reindeer Christmas Jumper", 18.0, "https://media.4rgos.it/s/Argos/tuc148017491_R_SET/1?w=540&h=732&fmt=webp", "https://www.tu.co.uk/product/tuc148017491", "Tu at Sainsbury's", "jumper"],
+["Monsoon", "Embellished Penguin Knit Jumper", 25.6, "https://media.4rgos.it/s/Argos/tuc149198131_R_SET/1?w=540&h=732&fmt=webp", "https://www.tu.co.uk/product/tuc149198131", "Tu at Sainsbury's", "jumper"],
+["Yumi", "Sequin Snowflake Fluffy Crew Neck Jumper", 45.0, "https://media.johnlewiscontent.com/i/JohnLewis/010855737?wid=500", "https://www.johnlewis.com/yumi-sequin-snowflake-fluffy-crew-neck-jumper/p114391143", "John Lewis", "jumper"],
 ["Chinti & Parker", "Let's Be Merry Wool Rich with Cashmere Jumper", 135.0, "https://media.johnlewiscontent.com/i/JohnLewis/015919208?wid=500", "https://www.johnlewis.com/chinti-parker-lets-be-merry-wool-rich-with-cashmere-jumper/p115896428", "John Lewis", "jumper"],
-["Ralph Lauren", "Wool Cashmere Blend Cable Knit Jumper", 159.0, "https://media.johnlewiscontent.com/i/JohnLewis/006261795?wid=500", "https://www.johnlewis.com/polo-ralph-lauren-wool-cashmere-blend-cable-knit-jumper-andover-cream/p111192198", "John Lewis", "jumper"],
-["Soft Goat", "Cashmere jumper", 396.0, "https://cdn.shopify.com/s/files/1/0883/3702/3240/files/30106030_59227083_2048_50266e1c-07ac-4b42-bb26-b337feff6c84.webp?width=500", "https://www.brownsfashion.com/products/soft-goat-cashmere-jumper-olpss2600171978", "Browns", "jumper"],
+["John Lewis", "Crew Neck Cashmere Jumper", 99.0, "https://media.johnlewiscontent.com/i/JohnLewis/013603630?wid=500", "https://www.johnlewis.com/john-lewis-crew-neck-cashmere-jumper/p115360584", "John Lewis", "jumper"],
+["Crew Clothing", "Fair Isle Jumper", 65.0, "https://media.johnlewiscontent.com/i/JohnLewis/016048228?wid=500", "https://www.johnlewis.com/crew-clothing-fair-isle-jumper-multi/p115943301", "John Lewis", "jumper"],
+["Ralph Lauren", "Wool Rich with Cashmere Sailor Collar Cable Knit Jumper", 375.0, "https://media.johnlewiscontent.com/i/JohnLewis/015619562?wid=500", "https://www.johnlewis.com/polo-ralph-lauren-wool-rich-with-cashmere-sailor-collar-cable-knit-jumper-authentic-cream/p115717177", "John Lewis", "jumper"],
+["Soft Goat", "Cashmere jumper", 396.0, "https://cdn.shopify.com/s/files/1/0883/3702/3240/files/30106030_59227083_2048_50266e1c-07ac-4b42-bb26-b337feff6c84.webp?width=500", "https://brownsfashion.com/products/soft-goat-cashmere-jumper-olpss2600171978", "Browns", "jumper"],
+["Chinti & Parker", "Wool Rich Santa Snoopy Jumper", 175.0, "https://media.johnlewiscontent.com/i/JohnLewis/015919436?wid=500", "https://www.johnlewis.com/chinti-parker-wool-rich-santa-snoopy-jumper/p115896463", "John Lewis", "jumper"],
 ["Ralph Lauren", "Fair Isle Wool Half-Zip Jumper", 545.0, "https://media.johnlewiscontent.com/i/JohnLewis/014358948?wid=500", "https://www.johnlewis.com/polo-ralph-lauren-fair-isle-wool-half-zip-jumper-black-combo/p115608042", "John Lewis", "jumper"],
-["Ralph Lauren", "Snowflake wool turtleneck sweater", 425.0, "https://cdn.shopify.com/s/files/1/0883/3702/3240/files/35781917_100790606_2048.webp?width=500", "https://www.brownsfashion.com/products/polo-ralph-lauren-snowflake-wool-turtleneck-sweater-olpss2700181647", "Browns", "jumper"],
-["Prada", "Cashmere crew-neck sweater with scarf", 3435.0, "https://cdn.shopify.com/s/files/1/0883/3702/3240/files/38292062_71401505_2048_80f40dac-b8fc-47fe-a62a-39dcac24a5d7.webp?width=500", "https://www.brownsfashion.com/products/prada-cashmere-crew-neck-sweater-with-scarf-olnaw2600183639", "Browns", "jumper"],
-["Tu", "Disney Princess Christmas Pyjama Set", 10.4, "https://media.4rgos.it/s/Argos/tuc148300288_R_SET/1?w=540&h=732&fmt=webp", "https://www.tu.co.uk/product/tuc148300288", "Tu at Sainsbury's", "pyjamas"],
-["Tu", "Coca-Cola Christmas Pyjama Set", 16.0, "https://media.4rgos.it/s/Argos/tuc147991582_R_SET/1?w=540&h=732&fmt=webp", "https://www.tu.co.uk/product/tuc147991582", "Tu at Sainsbury's", "pyjamas"],
-["Brand Threads", "Women's Harry Potter Christmas Pyjama Set", 40.0, "https://media.johnlewiscontent.com/i/JohnLewis/013222311?wid=500", "https://www.johnlewis.com/brand-threads-womens-harry-potter-christmas-pyjama-set-grey-multi/p115288048", "John Lewis", "pyjamas"],
-["Boux Avenue", "Candy Cane Fleece Christmas Pyjama Set", 40.0, "https://media.johnlewiscontent.com/i/JohnLewis/016396067?wid=500", "https://www.johnlewis.com/boux-avenue-candy-cane-fleece-christmas-pyjama-set-multi/p116029390", "John Lewis", "pyjamas"],
-["Chelsea Peers", "Christmas Village Print Long Pyjama Set", 58.0, "https://media.johnlewiscontent.com/i/JohnLewis/016078192?wid=500", "https://www.johnlewis.com/chelsea-peers-christmas-village-print-long-pyjama-set-off-white/p115946987", "John Lewis", "pyjamas"],
-["Chelsea Peers", "Christmas Tree Car Print Long Pyjama Set", 62.0, "https://media.johnlewiscontent.com/i/JohnLewis/016078191?wid=500", "https://www.johnlewis.com/chelsea-peers-christmas-tree-car-print-long-pyjama-set-white/p115946986", "John Lewis", "pyjamas"],
+["STAUD", "Lane cashmere sweater", 765.0, "https://cdn.shopify.com/s/files/1/0883/3702/3240/files/38951791_98916697_2048.webp?width=500", "https://brownsfashion.com/products/staud-lane-cashmere-sweater-olmss2700192850", "Browns", "jumper"],
+["Prada", "Wool and cashmere crew-neck sweater", 2215.0, "https://cdn.shopify.com/s/files/1/0883/3702/3240/files/39821331_99949824_2048.webp?width=500", "https://brownsfashion.com/products/prada-wool-and-cashmere-crew-neck-sweater-olnss2700203140", "Browns", "jumper"],
+["Tu", "Christmas Pink Baubles Satin Traditional Pyjamas", 20.0, "https://media.4rgos.it/s/Argos/tuc148378456_R_SET/1?w=540&h=732&fmt=webp", "https://www.tu.co.uk/product/tuc148378456", "Tu at Sainsbury's", "pyjamas"],
+["Polarn O. Pyret", "Women's Christmas Print Pyjama Set", 45.0, "https://media.johnlewiscontent.com/i/JohnLewis/015920889?wid=500", "https://www.johnlewis.com/polarn-o-pyret-womens-christmas-print-pyjama-set-blue/p115898661", "John Lewis", "pyjamas"],
+["Tu", "Gingerbread Sweatshirt & Pyjama Bottoms Set", 19.2, "https://media.4rgos.it/s/Argos/tuc148407659_R_SET/1?w=540&h=732&fmt=webp", "https://www.tu.co.uk/product/tuc148407659", "Tu at Sainsbury's", "pyjamas"],
+["Chelsea Peers", "Argyle Musical Santa Pyjamas", 68.0, "https://media.johnlewiscontent.com/i/JohnLewis/016109561?wid=500", "https://www.johnlewis.com/chelsea-peers-argyle-musical-santa-pyjamas-navy-multi/p115948916", "John Lewis", "pyjamas"],
+["Chelsea Peers", "Organic Cotton Embroidered Christmas Pyjamas", 65.0, "https://media.johnlewiscontent.com/i/JohnLewis/016109607?wid=500", "https://www.johnlewis.com/chelsea-peers-organic-cotton-embroidered-christmas-pyjamas-multi/p115948908", "John Lewis", "pyjamas"],
 ["John Lewis", "Bow Stripe Pyjamas", 55.0, "https://media.johnlewiscontent.com/i/JohnLewis/014029537?wid=500", "https://www.johnlewis.com/john-lewis-bow-stripe-pyjamas-blue/p115476068", "John Lewis", "pyjamas"],
-["Tu", "Khaki Heavyweight Check Scarf One Size", 10.4, "https://media.4rgos.it/s/Argos/tuc148215331_R_SET/1?w=540&h=732&fmt=webp", "https://www.tu.co.uk/product/tuc148215331", "Tu at Sainsbury's", "scarf"],
-["Tu", "Leopard Print Hooded Scarf", 9.6, "https://media.4rgos.it/s/Argos/tuc148186260_R_SET/1?w=540&h=732&fmt=webp", "https://www.tu.co.uk/product/tuc148186260", "Tu at Sainsbury's", "scarf"],
+["Tu", "Grey & Charcoal Argyle Pattern Scarf One Size", 9.6, "https://media.4rgos.it/s/Argos/tuc148236554_R_SET/1?w=540&h=732&fmt=webp", "https://www.tu.co.uk/product/tuc148236554", "Tu at Sainsbury's", "scarf"],
+["Tu", "Oatmeal Knitted Scarf One Size", 8.0, "https://media.4rgos.it/s/Argos/tuc148144351_R_SET/1?w=540&h=732&fmt=webp", "https://www.tu.co.uk/product/tuc148144351", "Tu at Sainsbury's", "scarf"],
+["Jigsaw", "Wool Rich with Cashmere Ribbed Snood", 49.0, "https://media.johnlewiscontent.com/i/JohnLewis/016286582?wid=500", "https://www.johnlewis.com/jigsaw-wool-rich-with-cashmere-ribbed-snood/p116082148", "John Lewis", "scarf"],
 ["Barbour", "Wool Rich with Cashmere Scarf", 31.96, "https://media.johnlewiscontent.com/i/JohnLewis/115252888?wid=500", "https://www.johnlewis.com/barbour-wool-rich-with-cashmere-scarf-shadow-tartan/p115826425", "John Lewis", "scarf"],
 ["Moss", "Check Wool Cashmere Blend Reversible Scarf", 49.95, "https://media.johnlewiscontent.com/i/JohnLewis/015497807?wid=500", "https://www.johnlewis.com/moss-check-wool-cashmere-blend-reversible-scarf-black-blue/p115608122", "John Lewis", "scarf"],
-["Mint Velvet", "Ebellished Knit Scarf with Cashmere", 39.0, "https://media.johnlewiscontent.com/i/JohnLewis/016271508?wid=500", "https://www.johnlewis.com/mint-velvet-ebellished-knit-scarf-with-cashmere/p115981745", "John Lewis", "scarf"],
-["Chinti & Parker", "Wool Rich with Cashmere Scarf", 75.0, "https://media.johnlewiscontent.com/i/JohnLewis/015923727?wid=500", "https://www.johnlewis.com/chinti-parker-wool-rich-with-cashmere-scarf/p115903341", "John Lewis", "scarf"],
-["John Lewis", "Pure Cashmere Woven Scarf", 75.0, "https://media.johnlewiscontent.com/i/JohnLewis/115082497?wid=500", "https://www.johnlewis.com/john-lewis-pure-cashmere-woven-scarf-navy/p115476075", "John Lewis", "scarf"],
-["Barbour", "Cashmere Scarf", 79.0, "https://media.johnlewiscontent.com/i/JohnLewis/115134258?wid=500", "https://www.johnlewis.com/barbour-cashmere-scarf-classic-tartan/p115292331", "John Lewis", "scarf"],
-["Mulberry", "Cashmere Fringe Scarf", 215.0, "https://media.johnlewiscontent.com/i/JohnLewis/113721913?wid=500", "https://www.johnlewis.com/mulberry-cashmere-fringe-scarf/p113721954", "John Lewis", "scarf"],
-["Brora", "Cashmere Check Scarf", 229.0, "https://media.johnlewiscontent.com/i/JohnLewis/015500781?wid=500", "https://www.johnlewis.com/brora-cashmere-check-scarf-ash-ocean/p115615241", "John Lewis", "scarf"],
-["Aspinal of London", "Pure Cashmere Heavyweight Scarf", 156.0, "https://media.johnlewiscontent.com/i/JohnLewis/116050031?wid=500", "https://www.johnlewis.com/aspinal-of-london-pure-cashmere-heavyweight-scarf-tartan/p116050117", "John Lewis", "scarf"],
-["Burberry", "Check-pattern scarf", 445.0, "https://cdn.shopify.com/s/files/1/0883/3702/3240/files/36324326_68268551_2048.webp?width=500", "https://www.brownsfashion.com/products/burberry-check-pattern-scarf-olaaw2600175629", "Browns", "scarf"],
-["Dolce & Gabbana", "Rose-print silk scarf", 475.0, "https://cdn.shopify.com/s/files/1/0883/3702/3240/files/41179663_100038905_2048.webp?width=500", "https://www.brownsfashion.com/products/dolce-gabbana-rose-print-silk-scarf-olass2700191636", "Browns", "scarf"],
+["Charles Tyrwhitt", "Check Cashmere Scarf", 89.95, "https://media.johnlewiscontent.com/i/JohnLewis/006691289?wid=500", "https://www.johnlewis.com/charles-tyrwhitt-check-cashmere-scarf-light-grey/p110813777", "John Lewis", "scarf"],
+["Chinti & Parker", "Peanuts Wool-Cashmere Snoopy Triangle Scarf", 65.0, "https://media.johnlewiscontent.com/i/JohnLewis/015484778?wid=500", "https://www.johnlewis.com/chinti-parker-peanuts-wool-cashmere-snoopy-triangle-scarf/p115588814", "John Lewis", "scarf"],
+["John Lewis", "Pure Cashmere Plain Scarf", 59.0, "https://media.johnlewiscontent.com/i/JohnLewis/114658109?wid=500", "https://www.johnlewis.com/john-lewis-pure-cashmere-plain-scarf/p115372675", "John Lewis", "scarf"],
+["Mulberry", "Cashmere Scarf", 225.0, "https://media.johnlewiscontent.com/i/JohnLewis/114707501?wid=500", "https://www.johnlewis.com/mulberry-cashmere-scarf-crumpet/p114708180", "John Lewis", "scarf"],
+["Brora", "Pure Cashmere Checked Chartouche Scarf", 229.0, "https://media.johnlewiscontent.com/i/JohnLewis/015916462?wid=500", "https://www.johnlewis.com/brora-pure-cashmere-checked-chartouche-scarf-raven-ginger/p115891957", "John Lewis", "scarf"],
+["Jigsaw", "Pure Cashmere Oversized Scarf", 179.0, "https://media.johnlewiscontent.com/i/JohnLewis/016286581?wid=500", "https://www.johnlewis.com/jigsaw-pure-cashmere-oversized-scarf/p115992322", "John Lewis", "scarf"],
+["Dolce & Gabbana", "Floral-print scarf", 418.0, "https://cdn.shopify.com/s/files/1/0883/3702/3240/files/32464787_63047046_2048_971d8cf0-ad28-45c9-8865-e5a83ae11cda.webp?width=500", "https://brownsfashion.com/products/dolce-gabbana-floral-print-scarf-olass2600161481", "Browns", "scarf"],
+["Dolce & Gabbana", "Rose-print silk scarf", 475.0, "https://cdn.shopify.com/s/files/1/0883/3702/3240/files/41179663_100038905_2048.webp?width=500", "https://brownsfashion.com/products/dolce-gabbana-rose-print-silk-scarf-olass2700191636", "Browns", "scarf"],
+["Prada", "Triangle-logo fringed scarf", 500.0, "https://cdn.shopify.com/s/files/1/0883/3702/3240/files/32576218_62747869_2048_aeea416c-5998-4b7c-9c4e-097a2ea165d9.webp?width=500", "https://brownsfashion.com/products/prada-triangle-logo-fringed-scarf-olaaw2500156130", "Browns", "scarf"],
+["Tu", "Christmas Reindeer Borg Mule Slippers", 9.6, "https://media.4rgos.it/s/Argos/tuc148276695_R_SET/1?w=540&h=732&fmt=webp", "https://www.tu.co.uk/product/tuc148276695", "Tu at Sainsbury's", "slippers"],
 ["Tu", "Reindeer Plush Faux Fur Boot Slippers", 7.2, "https://media.4rgos.it/s/Argos/tuc148240641_R_SET/1?w=540&h=732&fmt=webp", "https://www.tu.co.uk/product/tuc148240641", "Tu at Sainsbury's", "slippers"],
+["Simply Be", "Pink Closed Toe Mule Slippers Wide Fit", 11.2, "https://media.4rgos.it/s/Argos/tuc148860955_R_SET/1?w=540&h=732&fmt=webp", "https://www.tu.co.uk/product/tuc148860955", "Tu at Sainsbury's", "slippers"],
 ["Pretty You London", "Dolly Pom Pom Slippers", 26.0, "https://media.johnlewiscontent.com/i/JohnLewis/006340941?wid=500", "https://www.johnlewis.com/pretty-you-london-dolly-pom-pom-slippers/p109434352", "John Lewis", "slippers"],
-["totes", "Fairisle Slipper Socks", 18.0, "https://media.johnlewiscontent.com/i/JohnLewis/015563482?wid=500", "https://www.johnlewis.com/totes-fairisle-slipper-socks-one-size/p115644022", "John Lewis", "slippers"],
-["Hush Puppies", "Amara Suede Faux Fur Mule Slippers", 46.0, "https://media.johnlewiscontent.com/i/JohnLewis/015408069?wid=500", "https://www.johnlewis.com/hush-puppies-amara-suede-faux-fur-mule-slippers/p115513401", "John Lewis", "slippers"],
-["UGG", "Tazz II Suede Slippers", 125.0, "https://media.johnlewiscontent.com/i/JohnLewis/016273242?wid=500", "https://www.johnlewis.com/ugg-tazz-ii-suede-slippers-major-brown/p116006000", "John Lewis", "slippers"],
+["Monsoon", "Fluffy Snowflake Boot Slippers", 16.0, "https://media.4rgos.it/s/Argos/tuc149266341_R_SET/1?w=540&h=732&fmt=webp", "https://www.tu.co.uk/product/tuc149266341", "Tu at Sainsbury's", "slippers"],
+["totes", "Isotoner Borg Swept Back Mule Slippers", 26.0, "https://media.johnlewiscontent.com/i/JohnLewis/015698216?wid=500", "https://www.johnlewis.com/totes-isotoner-borg-swept-back-mule-slippers/p115710480", "John Lewis", "slippers"],
+["UGG", "Tasman II Slippers", 115.0, "https://media.johnlewiscontent.com/i/JohnLewis/014934171?wid=500", "https://www.johnlewis.com/ugg-tasman-ii-slippers-light-bronze/p115403929", "John Lewis", "slippers"],
+["John Lewis", "Sheepskin Mule Slippers", 55.0, "https://media.johnlewiscontent.com/i/JohnLewis/013247444?wid=500", "https://www.johnlewis.com/john-lewis-sheepskin-mule-slippers-burgundy/p115330576", "John Lewis", "slippers"],
 ["John Lewis", "Sheepskin Flatform Curly Borg Slipper Boots", 75.0, "https://media.johnlewiscontent.com/i/JohnLewis/013247429?wid=500", "https://www.johnlewis.com/john-lewis-sheepskin-flatform-curly-borg-slipper-boots-chestnut/p115376505", "John Lewis", "slippers"],
-["Chelsea Peers", "Sheepskin Borg Mule Slippers", 58.0, "https://media.johnlewiscontent.com/i/JohnLewis/015853437?wid=500", "https://www.johnlewis.com/chelsea-peers-sheepskin-borg-mule-slippers/p115833923", "John Lewis", "slippers"],
-["Versace", "Medusa-motif slippers", 150.0, "https://cdn.shopify.com/s/files/1/0883/3702/3240/files/33130101_65850658_2048.webp?width=500", "https://www.brownsfashion.com/products/versace-medusa-motif-slippers-ollcty100171460", "Browns", "slippers"],
-["Dolce & Gabbana", "Silk nappa leather flat slippers", 575.0, "https://cdn.shopify.com/s/files/1/0883/3702/3240/files/32464319_65072949_2048_380ed085-7bab-4620-a3a7-3a3b0af1774a.webp?width=500", "https://www.brownsfashion.com/products/dolce-gabbana-silk-nappa-leather-flat-slippers-olsss2600161625", "Browns", "slippers"],
-["Prada", "Suede slippers", 910.0, "https://cdn.shopify.com/s/files/1/0883/3702/3240/files/31067318_60125172_2048_a39a8832-0f16-45c0-8ce1-bb747bafd76a.webp?width=500", "https://www.brownsfashion.com/products/prada-suede-slippers-olsaw2500154172", "Browns", "slippers"],
-["Dolce & Gabbana", "Cowhide embellished flat slippers", 880.0, "https://cdn.shopify.com/s/files/1/0883/3702/3240/files/32464318_66670797_2048_1171628d-bb8c-4734-9a0f-fff50f91d57e.webp?width=500", "https://www.brownsfashion.com/products/dolce-gabbana-cowhide-embellished-flat-slippers-olsss2600161611", "Browns", "slippers"],
-["Tu", "Christmas Pudding Rattle Socks", 3.6, "https://media.4rgos.it/s/Argos/tuc148262234_R_SET/1?w=540&h=732&fmt=webp", "https://www.tu.co.uk/product/tuc148262234", "Tu at Sainsbury's", "socks"],
-["John Lewis", "Organic Cotton Rich Christmas Corgi Socks, Pack of 3", 12.0, "https://media.johnlewiscontent.com/i/JohnLewis/115096250?wid=500", "https://www.johnlewis.com/john-lewis-organic-cotton-rich-christmas-corgi-socks-pack-of-3-multi/p115302064", "John Lewis", "socks"],
-["White Stuff", "Santas Shop Cracker Sock", 6.4, "https://media.4rgos.it/s/Argos/tuc149275512_R_SET/1?w=540&h=732&fmt=webp", "https://www.tu.co.uk/product/tuc149275512", "Tu at Sainsbury's", "socks"],
+["Versace Home", "Cotton-terry jacquard slippers", 150.0, "https://cdn.shopify.com/s/files/1/0883/3702/3240/files/40758956_84937329_2048.webp?width=500", "https://brownsfashion.com/products/versace-home-cotton-terry-jacquard-slippers-ollcty200190034", "Browns", "slippers"],
+["Versace", "Medusa-motif slippers", 150.0, "https://cdn.shopify.com/s/files/1/0883/3702/3240/files/33130101_65850658_2048.webp?width=500", "https://brownsfashion.com/products/versace-medusa-motif-slippers-ollcty100171460", "Browns", "slippers"],
+["Dolce & Gabbana", "Flat slippers in calfskin", 472.0, "https://cdn.shopify.com/s/files/1/0883/3702/3240/files/30397948_59600349_2048_f064ec6a-678f-4ba0-8e13-4de63c8c7696.webp?width=500", "https://brownsfashion.com/products/dolce-gabbana-flat-slippers-in-calfskin-olsaw2500156843", "Browns", "slippers"],
+["Dolce & Gabbana", "Silk nappa leather flat slippers", 575.0, "https://cdn.shopify.com/s/files/1/0883/3702/3240/files/32464319_65072949_2048_380ed085-7bab-4620-a3a7-3a3b0af1774a.webp?width=500", "https://brownsfashion.com/products/dolce-gabbana-silk-nappa-leather-flat-slippers-olsss2600161625", "Browns", "slippers"],
+["Prada", "Suede slippers", 910.0, "https://cdn.shopify.com/s/files/1/0883/3702/3240/files/31067318_60125172_2048_a39a8832-0f16-45c0-8ce1-bb747bafd76a.webp?width=500", "https://brownsfashion.com/products/prada-suede-slippers-olsaw2500154172", "Browns", "slippers"],
+["John Lewis", "Organic Cotton Rich Candy Cane & Stripe Festive Crew Socks, Pack of 2", 10.0, "https://media.johnlewiscontent.com/i/JohnLewis/115364588?wid=500", "https://www.johnlewis.com/john-lewis-organic-cotton-rich-candy-cane-stripe-festive-crew-socks-pack-of-2-green/p115590506", "John Lewis", "socks"],
+["Happy Socks", "Cotton Rich Fair Isle Socks, Navy", 8.36, "https://media.johnlewiscontent.com/i/JohnLewis/115300672?wid=500", "https://www.johnlewis.com/happy-socks-cotton-rich-fair-isle-socks-navy-one-size/p115472425", "John Lewis", "socks"],
+["Tu", "Gingerbread & Candy Cane Cosy Socks 2-Pack", 3.6, "https://media.4rgos.it/s/Argos/tuc148374084_R_SET/1?w=540&h=732&fmt=webp", "https://www.tu.co.uk/product/tuc148374084", "Tu at Sainsbury's", "socks"],
 ["totes", "Toasties Women's Cashmere Blend Socks", 16.0, "https://media.johnlewiscontent.com/i/JohnLewis/015698362?wid=500", "https://www.johnlewis.com/totes-toasties-womens-cashmere-blend-socks/p115710505", "John Lewis", "socks"],
-["Ralph Lauren", "Cotton Rich Fair Isle & Stripe Festive Socks, Pack of 2, Red Mid", 25.0, "https://media.johnlewiscontent.com/i/JohnLewis/115278375?wid=500", "https://www.johnlewis.com/ralph-lauren-cotton-rich-fair-isle-stripe-festive-socks-pack-of-2-red-mid-one-size/p115617880", "John Lewis", "socks"],
-["Happy Socks", "Cotton Rich Christmas Socks, Pack of 3, Blue", 24.95, "https://media.johnlewiscontent.com/i/JohnLewis/115300670?wid=500", "https://www.johnlewis.com/happy-socks-cotton-rich-christmas-socks-pack-of-3-blue-one-size/p115472423", "John Lewis", "socks"],
-["AMIRI", "MA Core logo socks", 90.0, "https://cdn.shopify.com/s/files/1/0883/3702/3240/files/23912016_54023326_2048_3411a863-e194-4464-9a17-49e799221889.webp?width=500", "https://www.brownsfashion.com/products/amiri-ma-core-logo-socks-oo2aw2600186906", "Browns", "socks"],
-["London Sock Company", "Spots Cotton Blend Socks, Pack of 3", 56.0, "https://media.johnlewiscontent.com/i/JohnLewis/013601619?wid=500", "https://www.johnlewis.com/london-sock-company-spots-cotton-blend-socks-pack-of-3-mixed/p115634534", "John Lewis", "socks"],
-["RoToTo", "3 Pack Everyday Athletic Socks Pack B Multi", 70.0, "https://cdn.shopify.com/s/files/1/0491/9773/files/R1622-PACKB-M_01__1320x1320_q90_qc1.webp?width=500", "https://www.oipolloi.com/products/rototo-3-pack-everyday-athletic-socks-pack-b-multi", "Oi Polloi", "socks"],
-["Valentino Garavani", "Cotton pompom socks", 259.0, "https://cdn.shopify.com/s/files/1/0883/3702/3240/files/28498481_58682735_2048_2df78f2c-024b-4fca-a9bc-338b9f2a1c5c.webp?width=500", "https://www.brownsfashion.com/products/valentino-garavani-cotton-pompom-socks-olass2500150537", "Browns", "socks"],
-["Simone Rocha", "Jewel-embellished ribbed socks", 280.0, "https://cdn.shopify.com/s/files/1/0883/3702/3240/files/34008147_65011997_2048.webp?width=500", "https://www.brownsfashion.com/products/simone-rocha-jewel-embellished-ribbed-socks-oo2ss2600169643", "Browns", "socks"]
+["HUSH", "Murica Cashmere Blend Ribbed Socks", 19.0, "https://media.johnlewiscontent.com/i/JohnLewis/006327816?wid=500", "https://www.johnlewis.com/hush-murica-cashmere-blend-ribbed-socks-one-size/p6341634", "John Lewis", "socks"],
+["totes", "Fairisle Slipper Socks", 18.0, "https://media.johnlewiscontent.com/i/JohnLewis/015563482?wid=500", "https://www.johnlewis.com/totes-fairisle-slipper-socks-one-size/p115644022", "John Lewis", "socks"],
+["AMIRI", "MA Core logo socks", 90.0, "https://cdn.shopify.com/s/files/1/0883/3702/3240/files/23912008_54005399_2048.webp?width=500", "https://brownsfashion.com/products/amiri-ma-core-logo-socks-oo2aw2600187496", "Browns", "socks"],
+["RoToTo", "3 Pack Everyday Athletic Socks Pack A Multi", 70.0, "https://cdn.shopify.com/s/files/1/0491/9773/files/RoToTo_3_Pack_Everyday_Athletic_Socks_Pack_A_Multi_R1622-PACKA_auto_Front_1__1320x1320_q90_qc1.webp?width=500", "https://www.oipolloi.com/products/rototo-3-pack-everyday-athletic-socks-pack-a-multi", "Oi Polloi", "socks"],
+["Dr\u00f4le De Monsieur", "Slogan sock pack", 55.0, "https://cdn.shopify.com/s/files/1/0883/3702/3240/files/26722732_57017103_2048_acbcc4fd-4166-4ed7-ad3b-7c4afe755a1f.webp?width=500", "https://brownsfashion.com/products/dr-le-de-monsieur-slogan-sock-pack-omaaw2600188476", "Browns", "socks"],
+["Valentino Garavani", "Cotton pompom socks", 259.0, "https://cdn.shopify.com/s/files/1/0883/3702/3240/files/28498481_58682735_2048_2df78f2c-024b-4fca-a9bc-338b9f2a1c5c.webp?width=500", "https://brownsfashion.com/products/valentino-garavani-cotton-pompom-socks-olass2500150537", "Browns", "socks"],
+["Valentino Garavani", "VLogo Signature socks", 157.0, "https://cdn.shopify.com/s/files/1/0883/3702/3240/files/25741351_57144931_2048.webp?width=500", "https://brownsfashion.com/products/valentino-garavani-vlogo-signature-socks-olass2500148408", "Browns", "socks"],
+["Simone Rocha", "Jewel-embellished ribbed socks", 280.0, "https://cdn.shopify.com/s/files/1/0883/3702/3240/files/34008147_65011997_2048.webp?width=500", "https://brownsfashion.com/products/simone-rocha-jewel-embellished-ribbed-socks-oo2ss2600169643", "Browns", "socks"]
 ];
 const EMOJI = { jumper:'\u{1f9e5}', hat:'\u{1f9e2}', scarf:'\u{1f9e3}', gloves:'\u{1f9e4}', slippers:'\u{1f97f}', pyjamas:'\u{1f319}', socks:'\u{1f9e6}' };
 const NOUN = { jumper:'jumper', hat:'hat', scarf:'scarf', gloves:'gloves', slippers:'slippers', pyjamas:'PJs', socks:'socks' };
-const ROUNDS = 10, MIN_RATIO = 1.3, START = Date.UTC(2026, 11, 9);
+const ROUNDS = 10, START = Date.UTC(2026, 11, 9);
+// Price-gap band per round [min, max ratio]: rounds 1-3 easy, 4-7 medium, 8-10 close calls.
+const band = i => i < 3 ? [4, Infinity] : i < 7 ? [1.6, 4] : [1.25, 1.6];
+const ratio = ([a, b]) => Math.max(ITEMS[a][2], ITEMS[b][2]) / Math.min(ITEMS[a][2], ITEMS[b][2]);
 
 function mulberry32(a) { return () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a);
   t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
 const dayKey = d => d.getFullYear() * 10000 + (d.getMonth() + 1) * 100 + d.getDate();
 
-// Each round: two different items from the same category whose prices differ by at least 30%.
-function makeDay(key) {
-  const rng = mulberry32(key), used = new Set(), rounds = [];
-  for (let tries = 0; rounds.length < ROUNDS && tries < 5000; tries++) {
-    const a = Math.floor(rng() * ITEMS.length), b = Math.floor(rng() * ITEMS.length);
-    if (a === b || used.has(a) || used.has(b) || ITEMS[a][6] !== ITEMS[b][6]) continue;
-    const r = ITEMS[a][2] / ITEMS[b][2];
-    if (r < MIN_RATIO && r > 1 / MIN_RATIO) continue;
-    used.add(a); used.add(b); rounds.push([a, b]);
+// Two unused items of the same category whose price gap fits round i's band, or null.
+function pickPair(day, i) {
+  const [lo, hi] = band(i);
+  for (let t = 0; t < 20000; t++) {
+    const a = Math.floor(day.rng() * ITEMS.length), b = Math.floor(day.rng() * ITEMS.length);
+    if (a === b || day.used.has(a) || day.used.has(b) || ITEMS[a][6] !== ITEMS[b][6]) continue;
+    const r = ratio([a, b]);
+    if (r < lo || r >= hi) continue;
+    day.used.add(a); day.used.add(b); return [a, b];
   }
-  return rounds;
+  return null;
+}
+function makeDay(key) {
+  const day = { rng: mulberry32(key), used: new Set(), rounds: [] };
+  for (let i = 0; i < ROUNDS; i++) { const p = pickPair(day, i); if (p) day.rounds.push(p); }
+  return day;
 }
 
-if (location.hash === '#test') { // self-check a year of days
+if (location.hash === '#test') { // self-check a year of days, plus one spare pair per round for dead pictures
   const d = new Date(2026, 11, 9); let bad = 0;
   for (let i = 0; i < 366; i++, d.setDate(d.getDate() + 1)) {
-    const rs = makeDay(dayKey(d)), ids = rs.flat();
+    const day = makeDay(dayKey(d)), rs = day.rounds, ids = rs.flat();
     if (rs.length !== ROUNDS || new Set(ids).size !== ids.length ||
-        rs.some(([a, b]) => ITEMS[a][6] !== ITEMS[b][6] || Math.max(ITEMS[a][2], ITEMS[b][2]) / Math.min(ITEMS[a][2], ITEMS[b][2]) < MIN_RATIO)) bad++;
+        rs.some((p, j) => ITEMS[p[0]][6] !== ITEMS[p[1]][6] || ratio(p) < band(j)[0] || ratio(p) >= band(j)[1])) bad++;
   }
   console.assert(bad === 0, 'bad days: ' + bad);
   alert(bad === 0 ? 'Self-check passed: 366 days OK' : 'Self-check FAILED: ' + bad + ' bad days');
@@ -168,8 +186,10 @@ if (location.hash === '#test') { // self-check a year of days
 
 const now = new Date(), KEY = dayKey(now);
 const NUM = Math.floor((Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) - START) / 864e5) + 1;
-const rounds = makeDay(KEY), store = 'humbug-' + KEY;
+const day = makeDay(KEY), store = 'humbug-' + KEY;
 const state = JSON.parse(localStorage.getItem(store) || '{"res":[]}');
+const rounds = state.rounds || (state.rounds = day.rounds);
+rounds.flat().forEach(i => day.used.add(i));
 const save = () => localStorage.setItem(store, JSON.stringify(state));
 const app = document.getElementById('app');
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;' }[c]));
@@ -184,18 +204,42 @@ function card(i, show, win) {
   return `<div class="card ${win ? 'win' : ''}">
     <img class="pic" src="${esc(img)}" alt="${esc(brand + ' ' + name)}" referrerpolicy="no-referrer"
       onerror="this.outerHTML='<div class=ph>${EMOJI[cat]}</div>'">
-    <div class="brand">${esc(brand)}</div><div class="name">${esc(name)}</div>
+    <div class="brand">${show ? esc(brand) : 'Mystery brand \u{1f381}'}</div><div class="name">${esc(name)}</div>
     <div class="price ${show ? '' : 'hidden'}">${show ? gbp(price) : '\u{a3} ???'}</div>
-    <div class="shop"><a href="${esc(url)}" target="_blank" rel="noopener">${esc(shop)}</a></div></div>`;
+    <div class="shop">${show ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(shop)}</a>` : '&nbsp;'}</div></div>`;
 }
 
-function play() {
+// Resolves true if the picture loads within 8s. Cached so preloading the next round makes it instant.
+const imgCache = {};
+function imgOk(url) {
+  return imgCache[url] || (imgCache[url] = new Promise(res => {
+    const im = new Image(); im.referrerPolicy = 'no-referrer';
+    const t = setTimeout(() => res(false), 8000);
+    im.onload = () => { clearTimeout(t); res(true); }; im.onerror = () => { clearTimeout(t); res(false); };
+    im.src = url;
+  }));
+}
+const pairOk = p => Promise.all(p.map(i => imgOk(ITEMS[i][3]))).then(r => r.every(Boolean));
+
+// Swap out a pair with a dead picture for a spare pair of the same difficulty.
+async function checkRound(i) {
+  while (!(await pairOk(rounds[i]))) {
+    const p = pickPair(day, i);
+    if (!p) return; // no spare left: the card falls back to its emoji
+    rounds[i] = p; save();
+  }
+}
+
+async function play() {
   const i = state.res.length;
   if (i >= rounds.length) return finish();
+  app.innerHTML = `${pips()}<div class="verdict">\u{1f385} Wrapping the next round...</div>`;
+  await checkRound(i);
+  if (i + 1 < rounds.length) checkRound(i + 1);
   const [a, b] = rounds[i];
   app.innerHTML = `${pips()}<div class="pair">${card(a, true)}<div class="vs">VS</div>${card(b, false)}</div>
     <div class="btns"><button class="hi" id="hi">\u{2b06} Higher</button><button class="lo" id="lo">\u{2b07} Lower</button></div>
-    <div class="verdict">Is the <b>${esc(ITEMS[b][0])}</b> one higher or lower than ${gbp(ITEMS[a][2])}?</div>`;
+    <div class="verdict">Is the mystery ${NOUN[ITEMS[b][6]]} higher or lower than ${gbp(ITEMS[a][2])}?</div>`;
   document.getElementById('hi').onclick = () => guess(true);
   document.getElementById('lo').onclick = () => guess(false);
 }
